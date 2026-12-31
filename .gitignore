@@ -1,0 +1,9 @@
+# local tools & runtime output (not shipped)
+ffmpeg.exe
+tools/ffmpeg.exe
+DownloadProxy.dll
+tools/DownloadProxy.dll
+*.log
+*.i64
+out/
+_convert_work/
